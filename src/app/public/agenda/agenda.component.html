@@ -1,0 +1,11 @@
+<div class="container">
+  <header translationID="agenda.shows"></header>
+  <div class="agenda">
+    <div *ngFor="let tourDate of tourDates" class="agenda-item">
+      <app-agenda-item [info]="tourDate"></app-agenda-item>
+    </div>
+    <div *ngIf="!tourDates || tourDates.length === 0">
+      <p translationID="agenda.empty"></p>
+    </div>
+  </div>
+</div>

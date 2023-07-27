@@ -1,0 +1,119 @@
+@font-face {
+  font-family: "CrimsonText";
+  src: url("/assets/fonts/CrimsonText-Regular.ttf") format("truetype");
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  background-color: rgb(28,28,28);
+  position: sticky;
+  top: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 3.75rem;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 5;
+}
+.navbar-buttons {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: end;
+  align-items: center;
+  z-index: 5;
+}
+.horizontal-rule {
+  content: '';
+  position: sticky;
+  top: 4rem;
+  margin-top: -2px;
+  width: 100%;
+  height: 4px;
+  background-color: #DDD;
+  border-radius: 50% 25%;
+  z-index: 6;
+}
+
+.navbutton {
+  padding: 1rem 1rem;
+  &:not(:last-of-type) {
+    margin-right: 1rem;
+  }
+  a {
+    cursor:pointer;
+    font-size: 2rem;
+    font-family: CrimsonText;
+    text-decoration: none;
+    display: block;
+    position: relative;
+    color: #DDD;
+    transition:transform 300ms, scale 300ms ease-in;
+  }
+  a:hover:not(.home a), a:focus:not(.home a) {
+    transform: scale(1.15);
+  }
+  a:active {
+    color: #DDD;
+  }
+}
+.home a {
+  margin-bottom: -2rem;
+  img {
+    height: 8rem;
+    z-index: 16;
+  }
+}
+
+@media only screen and (max-width : 719px) and (orientation: portrait) {
+  .navbutton {
+    padding: 0.5rem;
+    &:not(:last-of-type) {
+      margin-right: 0.25rem;
+    }
+  }
+  .navbutton:not(.home) a {
+    font-size: 1.5rem;
+  }
+  .home a {
+    margin-bottom: -1.5rem;
+    img {
+      height: 4.2rem;
+      rotate: 12deg;
+    }
+  }
+}
+@media only screen and (max-height : 719px) and (orientation: landscape) {
+  .navbar {
+    position: relative;
+  }
+  .horizontal-rule {
+    visibility: hidden;
+  }
+  .home a {
+    top: 0.25rem;
+    position: fixed;
+    img {
+      height: 6rem;
+    }
+  }
+}
+@media screen and (min-width: 720px) and (min-height: 480px) {
+
+  .navbutton:not(.home) a {
+    font-size: 3.25rem !important;
+    margin-left: 2rem;
+  }
+  .horizontal-rule {
+    top: 8rem;
+  }
+  .home a img {
+    position: absolute;
+    top: -1rem;
+    height: 14rem;
+    z-index: 16;
+  }
+}

@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "CrimsonText";
+  src: url("/assets/fonts/CrimsonText-Regular.ttf") format("truetype");
+}
+
+.container {
+  display: flex;
+  flex-flow: column nowrap;
+  align-content: center;
+  margin: auto;
+  max-width: 36rem;
+  color: #DDD;
+  header {
+    margin-bottom: 2rem;
+  }
+}
+
+label {
+  font-size: 1.25rem;
+  font-family: CrimsonText;
+}
+form {
+  display: block;
+  margin: auto;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+input, textarea, button {
+  display: block;
+  margin-bottom: 1rem;
+  margin-top: 0.4rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+.error {
+  font-family: CrimsonText;
+  font-size: 0.9rem;
+  color: #EE1111;
+  margin-top: -0.75rem;
+  margin-bottom: 1.25rem;
+}
+textarea {
+  min-height: min(18rem, 50vh);
+  resize: vertical;
+}
+.succes-message {
+  color: lightgreen;
+  text-align: center;
+  margin: auto;
+  margin-top: 0.5rem;
+  font-family: CrimsonText;
+}
+
+@media only screen and (max-width : 719px) {
+  .container {
+    width: 90%;
+  }
+  button {
+    margin-bottom: 1rem;
+  }
+  input, textarea {
+    font-size: 0.9rem;
+  }
+  textarea {
+    min-height: 12rem;
+  }
+}

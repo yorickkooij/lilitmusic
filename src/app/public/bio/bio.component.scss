@@ -1,0 +1,93 @@
+.zoom-out {
+  perspective: 1000px;
+  height: min(100vw, calc(90vh - 8rem));
+  width: 100%;
+}
+@media only screen and (max-height : 719px) and (orientation: landscape) {
+  .zoom-out {
+    height: 100vh;
+  }
+}
+
+.zoom-out__slide div {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.zoom-out__slide img {
+  background-color: transparent;
+  width: 100%;
+  max-width: 1600px;
+  margin: auto;
+  height: 100%;
+  object-fit: cover;
+}
+p {
+  position: relative;
+  background-color: #000A;
+  padding: 0.5rem;
+  margin: 0 1rem;
+  &:first-of-type {
+    margin-top: 1rem;
+  }
+}
+@media screen and (min-width: 720px) and (min-height: 480px) {
+  p {
+    background-color: unset;
+  }
+}
+
+.navigation-wrapper {
+  position: relative;
+}
+
+.dots {
+  display: flex;
+  padding: 10px 0;
+  justify-content: center;
+}
+
+.dot {
+  border: none;
+  width: 10px;
+  height: 10px;
+  background: #c5c5c5;
+  border-radius: 50%;
+  margin: 0 5px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.dot:focus {
+  outline: none;
+}
+
+.dot.active {
+  background: #000;
+}
+
+.arrow {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  -webkit-transform: translateY(-50%);
+  fill: #fff;
+  cursor: pointer;
+}
+
+.arrow--left {
+  left: 5px;
+}
+
+.arrow--right {
+  left: auto;
+  right: 5px;
+}
+
+.arrow--disabled {
+  fill: rgba(255, 255, 255, 0.5);
+}

@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "CrimsonText";
+  src: url("/assets/fonts/CrimsonText-Regular.ttf") format("truetype");
+}
+div {
+  display: block;
+  margin: auto;
+  width: fit-content;
+}
+.date-form {
+  font-family: CrimsonText;
+}
+.single-date{
+  background-color: #DDD;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  p:not(:last-child) {
+    margin-right: 5px;
+  }
+  p input:not([type="checkbox"]) {
+    min-width: 16rem;
+    font-size: 1rem;
+  }
+}
+.action-buttons {
+  float: right;
+}

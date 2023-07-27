@@ -1,0 +1,9 @@
+<div class="message" *ngFor="let message of messages.messages">
+  <div class="row">
+    <p>{{message.name}}</p>
+    <p>{{message.email}}</p>
+    <p (click)="deleteMessage(message.key)">Delete</p>
+  </div>
+  <p>{{message.message}}</p>
+  <p class="small-italic" *ngIf="message.timestamp">{{message.timestamp}}</p>
+</div>

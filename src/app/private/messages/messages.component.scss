@@ -1,0 +1,55 @@
+@font-face {
+  font-family: "CrimsonText";
+  src: url("/assets/fonts/CrimsonText-Regular.ttf") format("truetype");
+}
+* {
+  padding: 0;
+  margin: 0;
+}
+.message {
+  background-color: #DDD;
+  border-radius: 0.5rem;
+  width: 50%;
+  min-width: 32rem;
+  margin: auto;
+  padding: 1rem;
+  p {
+    font-size: large;
+    font-family: CrimsonText;
+    padding: 0.25rem;
+  }
+  &:not(:last-child) {
+    margin-bottom: 2rem;
+  }
+  >:not(.row) {
+    padding-top: 1rem;
+  }
+}
+.row {
+  background-color: #EEE;
+  padding: 0.5rem;
+  border-radius: 0.33rem;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content:space-around;
+  * {
+    flex: 1 1 0;
+  }
+  :first-child {
+    font-weight: bold;
+  }
+  :nth-child(2) {
+    font-style: italic;
+  }
+  :last-child {
+    text-align: end;
+    &:hover {
+      background-color: #CCC;
+    }
+  }
+}
+.small-italic {
+  font-size: smaller;
+  font-style: italic;
+  text-align: end;
+}
