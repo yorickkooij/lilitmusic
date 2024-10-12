@@ -1,0 +1,33 @@
+<div class="menu-wrap">
+  <input #toggler type="checkbox" class="toggler">
+  <div class="hamburger"><div></div></div>
+  <div class="menu">
+    <div>
+      <div>
+        <ul>
+          <li *ngIf="auth.isLoggedIn()">
+            <a routerLink="/home" (click)="toggler.checked = false">Home</a>
+          </li>
+          <li>
+            <a href="#bio" pageScroll (click)="toggler.checked = false">Bio</a>
+          </li>
+          <li>
+            <a *ngIf="!auth.isLoggedIn()" href="#agenda" pageScroll (click)="toggler.checked = false">Agenda</a>
+            <a *ngIf="auth.isLoggedIn()"routerLink="/agenda-editor" (click)="toggler.checked = false">Bewerk Agenda</a>
+          </li>
+          <li>
+            <a *ngIf="!auth.isLoggedIn()" href="#contact" pageScroll (click)="toggler.checked = false">Contact</a>
+            <a *ngIf="auth.isLoggedIn()" routerLink="/messages" (click)="toggler.checked = false">Berichten</a>
+          </li>
+          <li>
+            <img class="noshadow" *ngIf="translationService.getCurrentLanguage() == 'gb'" src="../../../assets/icons/Flag_of_United_Kingdom_Flat_Round-64x64.png" (click)="changeLanguage()"/>
+            <img class="noshadow" *ngIf="translationService.getCurrentLanguage() == 'nl'" src="../../../assets/icons/Flag_of_Netherlands_Flat_Round-64x64.png" (click)="changeLanguage()"/>
+          </li>
+        </ul>
+        <div class=".socials">
+          <app-socials-component></app-socials-component>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

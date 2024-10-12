@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "CrimsonText";
+  src: url("/assets/fonts/CrimsonText-Regular.ttf") format("truetype");
+}
+.container {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+}
+.agenda {
+  max-width: 90vw;
+}
+.agenda-item {
+  position: relative;
+  margin-bottom: 3rem;
+  color: #DDD;
+}
+.agenda-item:not(:last-of-type)::after {
+  content: '';
+  display:block;
+  position: absolute;
+  bottom: -1.5rem;
+  width: 75%;
+  left: 12.5%;
+  height: 0.25rem;
+  background-color: #DDD;
+  border-radius: 50% 25%;
+}
+

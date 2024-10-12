@@ -1,0 +1,13 @@
+<div class="form" [formGroup]="form">
+  <p>
+    Email: <br>
+    <input type="text" formControlName="email" required>
+  </p>
+  <p>
+    Wachtwoord: <br>
+    <input type="text" formControlName="password" required password>
+  </p>
+  <p>
+    <button (click)="login()" [disabled]="form.invalid">Inloggen</button>
+  </p>
+</div>

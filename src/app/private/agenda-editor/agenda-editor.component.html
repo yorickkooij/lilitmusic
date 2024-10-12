@@ -1,0 +1,37 @@
+
+<div class="date-form" [formGroup]="formGroup">
+  <div formArrayName="dates">
+    <div *ngFor="let date of this.formArray.controls; let i=index">
+      <div class="single-date" [formGroupName]="i">
+        <div class="action-buttons">
+          <button *ngIf="i>0" (click)="moveUp(i)">up</button>
+          <button *ngIf="i < (formArray.length-1)" (click)="moveDown(i)">down</button>
+          <button (click)="delete(i)">delete</button>
+        </div>
+        <p>
+          Datum: <br>
+          <input type="text" formControlName="date">
+        </p>
+        <p>
+          Locatie: <br>
+          <input type="text" formControlName="venue">
+        </p>
+        <p>
+          Link: <br>
+          <input type="text" formControlName="ticketLink">
+        </p>
+        <p>
+          Uitverkocht: <input type="checkbox" formControlName="uitverkocht">
+        </p>
+      </div>
+    </div>
+  </div>
+  <p>
+    <button (click)="addDate()"> Datum Toevoegen + </button>
+  </p>
+  <p>
+    <button (click)="saveForm()">Opslaan</button>
+  </p>
+</div>
+
+

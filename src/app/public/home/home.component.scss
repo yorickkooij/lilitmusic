@@ -1,0 +1,48 @@
+.page-link {
+  display: block;
+  position: relative;
+  background-color: red;
+  visibility: hidden;
+  top: -5rem;
+}
+.video {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  max-height: 100vw;
+  height: calc(100vh - 3.75rem);
+  width: 100vw;
+  touch-action: auto;
+}
+.horizontal-rule {
+  content: '';
+  margin: 2rem auto 2rem;
+  width: 90%;
+  height: 2px;
+  background-color: #EEE;
+}
+.smallmargin {
+  margin-bottom: 1rem;
+}
+
+@media (max-height : 719px) and (orientation: landscape) {
+  .page-link {
+    top: -2rem;
+  }
+  .video {
+    height: 100vh;
+  }
+}
+@media screen and (min-width: 720px) and (min-height: 480px) {
+  .container {
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+  .page-link {
+    top: -6rem;
+  }
+  .horizontal-rule {
+    margin: 5rem auto;
+  }
+}
