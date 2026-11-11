@@ -1,8 +1,8 @@
 
 <div class="navbar">
   <div class="navbutton home">
-    <a *ngIf="auth.isLoggedIn()" routerLink="/home"><img class="noshadow" src="../../../assets/img/lilit-logo.png"></a>
-    <a *ngIf="!auth.isLoggedIn()" href="#home" pageScroll><img class="noshadow" src="../../../assets/img/lilit-logo.png"></a>
+    <a *ngIf="auth.isLoggedIn()" routerLink="/home"><img class="noshadow" src="assets/img/lilit-logo.png"></a>
+    <a *ngIf="!auth.isLoggedIn()" href="#home" pageScroll><img class="noshadow" src="assets/img/lilit-logo.png"></a>
   </div>
   <div class="navbar-buttons">
     <div *ngIf="auth.isLoggedIn()"routerLink="/agenda-editor" class="navbutton">

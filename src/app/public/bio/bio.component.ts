@@ -18,12 +18,12 @@ export class BioComponent implements AfterViewInit, OnDestroy {
   dotHelper: Array<Number> = [];
   details: TrackDetails | undefined;
   images: string[] = [
-    "../../../assets/img/Foto 1.jpg",
-    "../../../assets/img/Foto 2.jpg",
-    "../../../assets/img/Foto 3.jpg",
-    "../../../assets/img/Foto 4.jpg",
-    "../../../assets/img/Foto 5.jpg",
-    "../../../assets/img/Foto 6.jpg",
+    "assets/img/Foto 1.jpg",
+    "assets/img/Foto 2.jpg",
+    "assets/img/Foto 3.jpg",
+    "assets/img/Foto 4.jpg",
+    "assets/img/Foto 5.jpg",
+    "assets/img/Foto 6.jpg",
   ];
   constructor(private cdRef: ChangeDetectorRef) {}
 

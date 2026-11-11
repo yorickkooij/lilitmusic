@@ -20,8 +20,8 @@
             <a *ngIf="auth.isLoggedIn()" routerLink="/messages" (click)="toggler.checked = false">Berichten</a>
           </li>
           <li>
-            <img class="noshadow" *ngIf="translationService.getCurrentLanguage() == 'gb'" src="../../../assets/icons/Flag_of_United_Kingdom_Flat_Round-64x64.png" (click)="changeLanguage()"/>
-            <img class="noshadow" *ngIf="translationService.getCurrentLanguage() == 'nl'" src="../../../assets/icons/Flag_of_Netherlands_Flat_Round-64x64.png" (click)="changeLanguage()"/>
+            <img class="noshadow" *ngIf="translationService.getCurrentLanguage() == 'gb'" src="assets/icons/Flag_of_United_Kingdom_Flat_Round-64x64.png" (click)="changeLanguage()"/>
+            <img class="noshadow" *ngIf="translationService.getCurrentLanguage() == 'nl'" src="assets/icons/Flag_of_Netherlands_Flat_Round-64x64.png" (click)="changeLanguage()"/>
           </li>
         </ul>
         <div class=".socials">
