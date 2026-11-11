@@ -19,9 +19,6 @@ import { SocialsComponent } from './public/socials/socials.component';
 import { NgxPageScrollCoreModule } from 'ngx-page-scroll-core';
 import { NgxPageScrollModule } from 'ngx-page-scroll';
 import { HamburgerComponent } from './navbar/hamburger/hamburger.component';
-import { AlphabetPageComponent } from 'src/alphabet/alphabet-page.component';
-import { LetterComponent } from 'src/alphabet/letter/letter.component';
-import { MatchingExcerciseComponent } from 'src/alphabet/exercises/matching-excercise/matching-excercise.component';
 
 @NgModule({
   declarations: [
@@ -49,10 +46,7 @@ import { MatchingExcerciseComponent } from 'src/alphabet/exercises/matching-exce
       if ((t /= d / 2) < 1) { return c / 2 * Math.pow(2, 10 * (t - 1)) + b; }
       return c / 2 * (-Math.pow(2, -10 * --t) + 2) + b;
     }}),
-    NgxPageScrollModule,
-    AlphabetPageComponent,
-    LetterComponent,
-    MatchingExcerciseComponent
+    NgxPageScrollModule
   ],
   providers: [
     [DatePipe]

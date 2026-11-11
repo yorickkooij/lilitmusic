@@ -8,7 +8,6 @@ import { HomeComponent } from './public/home/home.component';
 import { MessagesComponent } from './private/messages/messages.component';
 import { LoginComponent } from './private/login/login.component';
 import { AuthGuard } from './private/authguard.guard';
-import { AlphabetPageComponent } from 'src/alphabet/alphabet-page.component';
 
 const routes: Routes = [
   {path: 'bio', component: BioComponent},
@@ -17,7 +16,6 @@ const routes: Routes = [
   {path: 'messages', component: MessagesComponent, canActivate: [AuthGuard]},
   {path: 'agenda-editor', component: AgendaEditorComponent, canActivate: [AuthGuard]},
   {path: 'login', component: LoginComponent},
-  {path: 'alphabet', component: AlphabetPageComponent},
   {path: '**', component: HomeComponent}
 ]
 
