@@ -2,7 +2,8 @@ import { Directive, ElementRef, EventEmitter, Injectable, Input, OnDestroy, OnIn
 import { Subscription } from 'rxjs';
 
 @Directive({
-  selector: '[translationID]'
+    selector: '[translationID]',
+    standalone: false
 })
 export class TranslationDirective implements OnDestroy, OnInit {
   @Input() translationID = '';

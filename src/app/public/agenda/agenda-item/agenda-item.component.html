@@ -1,7 +1,13 @@
 <div class="row">
   <div>{{info.date || 'T.B.A.'}}</div>
   <div>{{info.venue | uppercase}}</div>
-  <div *ngIf="info.uitverkocht" translationID="agenda.soldout">UITVERKOCHT</div>
-  <div *ngIf="!info.uitverkocht && info.ticketLink" class="button"><a [href]="info.ticketLink" target="_blank" translationID="agenda.buy-tickets">KOOP TICKETS &rarr;</a></div>
-  <div *ngIf="!info.uitverkocht && !info.ticketLink" translationID="agenda.info-follows">MEER INFO VOLGT...</div>
+  @if (info.uitverkocht) {
+    <div translationID="agenda.soldout">UITVERKOCHT</div>
+  }
+  @if (!info.uitverkocht && info.ticketLink) {
+    <div class="button"><a [href]="info.ticketLink" target="_blank" translationID="agenda.buy-tickets">KOOP TICKETS &rarr;</a></div>
+  }
+  @if (!info.uitverkocht && !info.ticketLink) {
+    <div translationID="agenda.info-follows">MEER INFO VOLGT...</div>
+  }
 </div>

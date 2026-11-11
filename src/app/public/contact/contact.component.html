@@ -4,23 +4,31 @@
 
     <label for="name" translationID="contact.name">Naam</label>
     <input id="name" formControlName="name" type="text" required>
-    <div class="error" translationID="contact.name-error" *ngIf="contactForm.get('name')?.invalid && contactForm.get('name')?.touched">
-      Vul een naam in.
-    </div>
+    @if (contactForm.get('name')?.invalid && contactForm.get('name')?.touched) {
+      <div class="error" translationID="contact.name-error">
+        Vul een naam in.
+      </div>
+    }
 
     <label for="email" translationID="contact.email">Email-adres</label>
     <input id="email" formControlName="email" type="text" email required>
-    <div class="error" translationID="contact.email-error" *ngIf="contactForm.get('email')?.invalid && contactForm.get('email')?.touched">
-      Vul een email-adres in.
-    </div>
+    @if (contactForm.get('email')?.invalid && contactForm.get('email')?.touched) {
+      <div class="error" translationID="contact.email-error">
+        Vul een email-adres in.
+      </div>
+    }
 
     <label for="message" translationID="contact.message">Bericht</label>
     <textarea id="message" formControlName="message" required></textarea>
-    <div class="error" translationID="contact.message-error" *ngIf="contactForm.get('message')?.invalid && contactForm.get('message')?.touched">
-      Vul een bericht in.
-    </div>
+    @if (contactForm.get('message')?.invalid && contactForm.get('message')?.touched) {
+      <div class="error" translationID="contact.message-error">
+        Vul een bericht in.
+      </div>
+    }
 
     <button translationID="contact.submit" [disabled]="!contactForm.valid" (click)="onSubmit()">Verstuur</button>
   </div>
 </form>
-<p *ngIf="showSuccesMessage" class="succes-message" translationID="contact.succes"></p>
+@if (showSuccesMessage) {
+  <p class="succes-message" translationID="contact.succes"></p>
+}

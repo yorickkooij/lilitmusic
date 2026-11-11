@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 export type TourDate = {
   date: string,
@@ -8,9 +8,11 @@ export type TourDate = {
 }
 
 @Component({
-  selector: 'app-agenda-item',
-  templateUrl: './agenda-item.component.html',
-  styleUrls: ['./agenda-item.component.scss']
+    selector: 'app-agenda-item',
+    templateUrl: './agenda-item.component.html',
+    styleUrls: ['./agenda-item.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class AgendaItemComponent {
   constructor() {}

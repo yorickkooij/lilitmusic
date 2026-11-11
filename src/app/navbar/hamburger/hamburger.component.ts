@@ -1,12 +1,14 @@
-import { Component } from '@angular/core';
-import { AuthenticationService } from 'src/app/services/authentication.service';
-import { TranslationService } from 'src/app/services/translation.service';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { AuthenticationService } from '../../services/authentication.service';
+import { TranslationService } from '../../services/translation.service';
 import getUnicodeFlagIcon from 'country-flag-icons/unicode'
 
 @Component({
-  selector: 'app-hamburger',
-  templateUrl: './hamburger.component.html',
-  styleUrls: ['./hamburger.component.scss']
+    selector: 'app-hamburger',
+    templateUrl: './hamburger.component.html',
+    styleUrls: ['./hamburger.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class HamburgerComponent {
   public getFlag = getUnicodeFlagIcon;

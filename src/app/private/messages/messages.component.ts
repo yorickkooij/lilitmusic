@@ -1,9 +1,11 @@
-import { Component } from '@angular/core';
-import { MessagingService } from 'src/app/services/messaging.service';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { MessagingService } from '../../services/messaging.service';
 
 @Component({
-  templateUrl: './messages.component.html',
-  styleUrls: ['./messages.component.scss']
+    templateUrl: './messages.component.html',
+    styleUrls: ['./messages.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class MessagesComponent {
 

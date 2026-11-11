@@ -1,11 +1,13 @@
 import { HttpClient } from '@angular/common/http';
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormArray, FormBuilder, FormGroup } from '@angular/forms';
-import { AuthenticationService } from 'src/app/services/authentication.service';
+import { AuthenticationService } from '../../services/authentication.service';
 
 @Component({
-  templateUrl: './agenda-editor.component.html',
-  styleUrls: ['./agenda-editor.component.scss']
+    templateUrl: './agenda-editor.component.html',
+    styleUrls: ['./agenda-editor.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class AgendaEditorComponent implements OnInit {
   formGroup: FormGroup;

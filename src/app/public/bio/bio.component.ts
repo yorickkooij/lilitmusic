@@ -1,13 +1,15 @@
-import { AfterViewInit, ChangeDetectorRef, Component, ElementRef, OnDestroy, ViewChild } from '@angular/core';
+import { AfterViewInit, ChangeDetectorRef, Component, ElementRef, OnDestroy, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import KeenSlider, { KeenSliderInstance, TrackDetails } from "keen-slider"
 
 @Component({
-  selector: 'app-bio-component',
-  templateUrl: './bio.component.html',
-  styleUrls: [
-    '../../../../node_modules/keen-slider/keen-slider.min.css',
-    './bio.component.scss'
-]
+    selector: 'app-bio-component',
+    templateUrl: './bio.component.html',
+    styleUrls: [
+        '../../../../node_modules/keen-slider/keen-slider.min.css',
+        './bio.component.scss'
+    ],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class BioComponent implements AfterViewInit, OnDestroy {
   @ViewChild("sliderRef") sliderRef: ElementRef<HTMLElement>

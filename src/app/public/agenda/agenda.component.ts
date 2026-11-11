@@ -1,12 +1,14 @@
 import { DatePipe } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { TourDate } from './agenda-item/agenda-item.component';
 
 @Component({
-  selector: 'app-agenda-component',
-  templateUrl: './agenda.component.html',
-  styleUrls: ['./agenda.component.scss']
+    selector: 'app-agenda-component',
+    templateUrl: './agenda.component.html',
+    styleUrls: ['./agenda.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class AgendaComponent implements OnInit {
 
