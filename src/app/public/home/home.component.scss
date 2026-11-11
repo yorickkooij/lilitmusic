@@ -1,3 +1,8 @@
+// Undo Bootstrap's .container sizing (fixed max-widths, width: 100%): with the 2rem side margins below it pushed the page off-center.
+.container {
+  width: auto;
+  max-width: none;
+}
 .page-link {
   display: block;
   position: relative;
